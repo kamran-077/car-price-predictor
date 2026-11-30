@@ -75,11 +75,6 @@ Streamlit	Web app UI
 ├── 1_04__Real-life_example.csv     # Dataset
 ├── requirements.txt                # Dependencies
 └── README.md
-🚀 How to Run Locally
-Clone the repository
-bash
-git clone https://github.com/<your-username>/<your-repo-name>.git
-cd <your-repo-name>
 Install dependencies
 bash
 pip install -r requirements.txt
@@ -111,6 +106,6 @@ Save the trained model so it does not retrain on every upload
 Deploy on Streamlit Community Cloud
 👨‍💻 Author
 
-Made by <Kamran Shahid> GitHub: @<your-username>
+Made by <Kamran Shahid> GitHub: @<kamran-077>
 
 ⭐ If you found this project useful, give it a star!
