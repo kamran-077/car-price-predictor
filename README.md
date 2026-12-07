@@ -104,7 +104,7 @@ Use cross-validation and hyperparameter tuning
 Handle outliers in Price and Mileage more carefully
 Save the trained model so it does not retrain on every upload
 Deploy on Streamlit Community Cloud
-👨‍💻 Author
+
 
 Made by <Kamran Shahid> GitHub: @<kamran-077>
 
